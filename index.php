@@ -5,7 +5,7 @@
 <h1>Bienvenido a mi pagina web</h1>
 <p>Aplicacion PHP desplegada con GitHub + AWS CodePipeline + Elastic Beanstalk</p>
 <h2>Brayan Fernando Ramos Hernandez - 22450626</h2>
-<p><b>Version 1</b></p>
+<p><b>Version 2</b> - cambio publicado automaticamente por CodePipeline</p>
 <p>PHP <?php echo phpversion(); ?></p>
 </body>
 </html>
